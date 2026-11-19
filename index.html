@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Учись умнее — лайфхаки для школьников</title>
 <style>
-  /* ===== Цвета (меняются при смене темы) ===== */
+
   :root {
     --bg: #0f2a2c; --bg2: #173a3c; --text: #eaf6f2; --muted: #9bc2bb;
     --accent: #ffd166; --line: #2b5558; --ok: #5fd6a0;
@@ -25,7 +25,7 @@
   .meta { color: var(--muted); font-size: .95rem; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-  /* ===== Шапка ===== */
+
   header { position: -webkit-sticky; position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
   .logo { font-family: Georgia, serif; font-weight: bold; font-size: 1.15rem; }
   nav { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
@@ -36,7 +36,7 @@
   .primary { background: var(--accent); color: #12302f; border: none; font-weight: 600; }
   :root[data-theme="light"] .primary { color: #fff; }
 
-  /* ===== Главный экран: стикеры ===== */
+
   .hero { min-height: 80vh; display: flex; align-items: center; }
   .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; }
   .hero h1 { font-size: 3.2rem; margin-bottom: 16px; }
@@ -47,7 +47,7 @@
   .n2 { background: #a8e6cf; top: 90px; left: 120px; transform: rotate(4deg); }
   .n3 { background: #ffb3c1; top: 170px; left: 20px; transform: rotate(-2deg); }
 
-  /* ===== Техники ===== */
+
   .picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
   .picker button[aria-pressed="true"] { background: var(--accent); color: #12302f; border-color: var(--accent); font-weight: 600; }
   :root[data-theme="light"] .picker button[aria-pressed="true"] { color: #fff; }
@@ -56,22 +56,22 @@
   .card ol { margin: 14px 0 0 22px; color: var(--muted); }
   .card li { margin-bottom: 4px; }
 
-  /* Кнопки, которым нужен JavaScript, показываем только если он работает */
+
   .need-js { display: none; }
   .js .need-js { display: inline-block; }
   .nojs-note { color: var(--muted); font-size: .95rem; margin-top: 10px; }
 
-  /* ===== Карточки методов (видны без JavaScript) ===== */
+
   .mgrid { display: flex; flex-wrap: wrap; margin: -8px; }
   .mcard { flex: 1 1 280px; margin: 8px; }
   .mcard h3 { font-size: 1.35rem; }
 
-  /* ===== Таймер ===== */
+
   .timer { text-align: center; }
   #time { font-family: Georgia, serif; font-size: 5.5rem; margin: 8px 0; }
   .timer .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
 
-  /* ===== Совет и чек-лист ===== */
+
   #tip { font-size: 1.2rem; min-height: 4.5em; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; text-align: center; }
   .checks { list-style: none; }
   .checks li { margin-bottom: 10px; }
@@ -81,7 +81,7 @@
   .bar { height: 10px; background: var(--line); border-radius: 6px; overflow: hidden; margin: 18px 0 6px; }
   #barFill { height: 100%; width: 0; background: var(--ok); transition: width .3s; }
 
-  /* ===== Подвал и окошко ===== */
+
   footer { border-top: 1px solid var(--line); padding: 24px 20px; text-align: center; }
   .mini { font-size: .85rem; padding: 5px 12px; color: var(--muted); }
   .modal { display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 100; background: rgba(10,10,30,.65); align-items: center; justify-content: center; padding: 20px; }
@@ -92,14 +92,14 @@
   .modal-box button { margin-top: 16px; }
   @keyframes pop { from { opacity: 0; transform: scale(.9) translateY(10px); } }
 
-  /* ===== Пояснение, для чего сайт ===== */
+
   .hero .purpose { color: var(--text); font-size: 1.1rem; max-width: 50ch; margin-bottom: 14px; }
   .hero .purpose b { color: var(--accent); }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
   .chips a { text-decoration: none; color: var(--text); font-size: .9rem; padding: 5px 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg2); }
   .chips a:hover { border-color: var(--accent); }
 
-  /* ===== Телефоны ===== */
+
   @media (max-width: 720px) {
     h2 { font-size: 1.7rem; }
     .hero h1 { font-size: 2.1rem; }
@@ -128,7 +128,7 @@
 </header>
 
 <main>
-  <!-- Раздел 1: главная -->
+
   <section class="hero">
     <div class="wrap">
       <div>
@@ -151,7 +151,7 @@
     </div>
   </section>
 
-  <!-- Раздел 2: методы -->
+
   <section id="methods">
     <div class="wrap">
       <h2>Методы запоминания</h2>
@@ -166,7 +166,7 @@
     </div>
   </section>
 
-  <!-- Раздел 3: таймер Помодоро -->
+
   <section id="timer">
     <div class="wrap">
       <h2>Таймер Помодоро</h2>
@@ -184,7 +184,7 @@
     </div>
   </section>
 
-  <!-- Раздел 4: случайный совет -->
+
   <section id="tips">
     <div class="wrap">
       <h2>Совет дня</h2>
@@ -197,7 +197,7 @@
     </div>
   </section>
 
-  <!-- Раздел 5: чек-лист -->
+
   <section id="check">
     <div class="wrap">
       <h2>Чек-лист перед контрольной</h2>
@@ -215,7 +215,7 @@
   <button class="mini" id="infoBtn">О проекте</button>
 </footer>
 
-<!-- Всплывающее окошко с авторами -->
+
 <div class="modal" id="infoDialog" role="dialog" aria-modal="true"><div class="modal-box">
   <h3>О проекте</h3>
   <p>Авторы: Рагозин Михаил; Козлов Павел</p>
@@ -224,10 +224,10 @@
 </div></div>
 
 <script>
-/* ===== Таймер Помодоро ===== */
+
 let working = true, left = 25 * 60, running = null, cycles = 0;
 const timeEl = document.getElementById("time");
-function draw() {  // выводим время в формате мм:сс
+function draw() {
   const m = String(Math.floor(left / 60)).padStart(2, "0");
   const s = String(left % 60).padStart(2, "0");
   timeEl.textContent = m + ":" + s;
@@ -235,7 +235,7 @@ function draw() {  // выводим время в формате мм:сс
 }
 function tick() {
   left--;
-  if (left <= 0) {                 // отрезок закончился, меняем режим
+  if (left <= 0) {
     if (working) { cycles++; document.getElementById("count").textContent = "Завершено циклов: " + cycles; }
     working = !working;
     left = (working ? 25 : 5) * 60;
@@ -256,7 +256,7 @@ document.getElementById("resetBtn").onclick = () => {
   draw();
 };
 
-/* ===== Случайные советы ===== */
+
 const tips = [
   "Начни с самого сложного предмета, пока голова свежая.",
   "Спи не меньше 8 часов: именно во сне мозг закрепляет выученное.",
@@ -272,40 +272,40 @@ const tips = [
 let lastTip = -1;
 document.getElementById("tipBtn").onclick = () => {
   let n;
-  do { n = Math.floor(Math.random() * tips.length); } while (n === lastTip); // без повторов подряд
+  do { n = Math.floor(Math.random() * tips.length); } while (n === lastTip);
   lastTip = n;
   document.getElementById("tip").textContent = tips[n];
 };
 
-/* ===== Чек-лист ===== */
+
 const items = ["Собрал все темы и конспекты", "Составил план повторения", "Решил хотя бы 5 задач без подсказок", "Объяснил тему вслух", "Лёг спать вовремя"];
 const list = document.getElementById("checks");
-list.innerHTML = ""; // убираем запасной HTML, список строит JS
+list.innerHTML = "";
 items.forEach(t => {
   const li = document.createElement("li");
   li.innerHTML = '<label><input type="checkbox"><span>' + t + "</span></label>";
   li.querySelector("input").onchange = updateBar;
   list.appendChild(li);
 });
-function updateBar() {  // считаем отмеченные пункты
+function updateBar() {
   const done = list.querySelectorAll("input:checked").length;
   document.getElementById("barFill").style.width = (done / items.length * 100) + "%";
   document.getElementById("barText").textContent = "Выполнено " + done + " из " + items.length + (done === items.length ? ". Ты готов!" : "");
 }
 updateBar();
 
-/* ===== Тема ===== */
+
 document.getElementById("themeBtn").onclick = () => {
   const r = document.documentElement;
   r.dataset.theme = r.dataset.theme === "light" ? "dark" : "light";
 };
 
-/* ===== Окошко «О проекте» ===== */
+
 const dlg = document.getElementById("infoDialog");
 document.getElementById("infoBtn").onclick = () => dlg.classList.add("open");
 document.getElementById("infoClose").onclick = () => dlg.classList.remove("open");
-dlg.onclick = e => { if (e.target === dlg) dlg.classList.remove("open"); }; // клик по фону закрывает окно
-document.onkeydown = e => { if (e.key === "Escape") dlg.classList.remove("open"); }; // Esc закрывает окно
+dlg.onclick = e => { if (e.target === dlg) dlg.classList.remove("open"); };
+document.onkeydown = e => { if (e.key === "Escape") dlg.classList.remove("open"); };
 </script>
 </body>
 </html>
